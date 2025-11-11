@@ -1,0 +1,315 @@
+<!DOCTYPE html>
+<html lang="bn">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Free TikTok Boosting</title>
+<style>
+  @import url('https://fonts.googleapis.com/css2?family=Poppins:wght@400;600&display=swap');
+  body {
+    margin: 0;
+    padding: 0;
+    font-family: 'Poppins', sans-serif;
+    background: linear-gradient(180deg, #f5f7fa, #c3cfe2);
+    display: flex;
+    flex-direction: column;
+    height: 100vh;
+  }
+
+  header {
+    background: linear-gradient(135deg, #6a11cb, #2575fc);
+    color: white;
+    text-align: center;
+    padding: 15px 0;
+    font-size: 20px;
+    font-weight: 600;
+    box-shadow: 0 3px 10px rgba(0,0,0,0.2);
+  }
+
+  .page {
+    flex: 1;
+    display: none;
+    padding: 20px;
+    overflow-y: auto;
+  }
+
+  .active {
+    display: block;
+  }
+
+  .notice-box {
+    background: white;
+    border-radius: 20px;
+    box-shadow: 0 4px 15px rgba(0,0,0,0.1);
+    padding: 20px;
+    line-height: 1.7;
+  }
+
+  .notice-box h2 {
+    color: #2575fc;
+    text-align: center;
+  }
+
+  .highlight {
+    color: #ff5252;
+    font-weight: 600;
+  }
+
+  .ad-progress {
+    margin-top: 15px;
+    font-size: 16px;
+  }
+
+  .ad-button {
+    background: #00c853;
+    color: white;
+    padding: 12px 18px;
+    border: none;
+    border-radius: 30px;
+    font-weight: bold;
+    cursor: pointer;
+    margin-top: 15px;
+    box-shadow: 0 3px 10px rgba(0,0,0,0.3);
+    transition: 0.3s;
+  }
+
+  .ad-button:active {
+    transform: scale(0.95);
+  }
+
+  .locked {
+    opacity: 0.6;
+    pointer-events: none;
+  }
+
+  .timer {
+    font-size: 18px;
+    font-weight: bold;
+    color: #ff5252;
+    margin-top: 15px;
+    text-align: center;
+  }
+
+  .bottom-nav {
+    display: flex;
+    justify-content: space-around;
+    background: white;
+    box-shadow: 0 -2px 10px rgba(0,0,0,0.1);
+    padding: 10px 0;
+  }
+
+  .nav-btn {
+    flex: 1;
+    text-align: center;
+    color: #888;
+    font-weight: 600;
+    cursor: pointer;
+    transition: 0.3s;
+  }
+
+  .nav-btn.active {
+    color: #2575fc;
+  }
+
+  .link-btn {
+    display: inline-block;
+    background: #2575fc;
+    color: white;
+    padding: 10px 20px;
+    border-radius: 25px;
+    margin-top: 20px;
+    font-weight: 600;
+    text-decoration: none;
+    box-shadow: 0 4px 10px rgba(0,0,0,0.2);
+    text-align: center;
+  }
+
+  /* small container for ad area */
+  #adContainer {
+    margin-top: 18px;
+    min-height: 80px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+  }
+
+  .small-note {
+    font-size: 13px;
+    color: #666;
+    margin-top: 8px;
+  }
+</style>
+</head>
+<body>
+
+<header>🎁 Free TikTok Boosting</header>
+
+<!-- Home Page -->
+<div id="home" class="page active">
+  <div class="notice-box">
+    <h2>📢 গুরুত্বপূর্ণ নোটিশ</h2>
+    <p>আপনাকে অবশ্যই <span class="highlight">১০টি অ্যাড</span> দেখতে হবে।</p>
+    <p>👉 ১০টি অ্যাড দেখলে আপনি পাবেন <b>১০০ পয়েন্ট</b>।</p>
+    <p>⏱️ ১০০ পয়েন্টে আপনি <b>১ ঘন্টা ৩০ মিনিট</b> ফ্রি TikTok Boosting চালাতে পারবেন।</p>
+    <p>⚠️ ১ ঘন্টা ৩০ মিনিট পর এটি <b>অটোমেটিক বন্ধ</b> হয়ে যাবে এবং <b>৩ ঘন্টা পর</b> পুনরায় দেখতে পারবেন।</p>
+    <p>🚫 একবার অ্যাপস থেকে বেরিয়ে গেলে পুনরায় প্রবেশ করলে আবারও <b>১০টি অ্যাড</b> দেখতে হবে।</p>
+    <p>📢 সর্বশেষ আপডেট পেতে আমাদের টেলিগ্রাম চ্যানেলে যুক্ত থাকুন:</p>
+    <a href="https://t.me/arafatnxt" target="_blank" class="link-btn">📲 Join Telegram Channel</a>
+  </div>
+</div>
+
+<!-- Boosting Page -->
+<div id="coins" class="page">
+  <h2>🚀 Free TikTok Boosting</h2>
+  <div id="boostStatus">
+    <p>🔒 আনলক করার জন্য আগে ১০টি অ্যাড দেখুন।</p>
+  </div>
+  <div id="timer" class="timer"></div>
+</div>
+
+<!-- Earn Page -->
+<div id="earn" class="page">
+  <h2>🎬 Earn Coins by Watching Ads</h2>
+  <p>প্রতিটি অ্যাড দেখলে আপনি পাবেন ১০ পয়েন্ট।</p>
+  <p>১০টি অ্যাড শেষে আনলক হবে <b>Free TikTok Boosting</b>।</p>
+
+  <div class="ad-progress" id="progress">দেখেছেন: 0/10 অ্যাড</div>
+
+  <!-- Watch Ad button — ক্লিক করলে নিচের adContainer-এ স্ক্রিপ্ট ইনজেক্ট হবে -->
+  <button id="watchAd" class="ad-button">🎥 অ্যাড দেখুন</button>
+
+  <!-- এখানে অ্যাড লোড হলে কন্টেন্ট দেখানো হবে -->
+  <div id="adContainer"></div>
+  <div class="small-note">অ্যাড যদি না আসে, ফোন/নেটওয়ার্ক চেক করুন বা কিছু সময় পরে চেষ্টা করুন।</div>
+
+  <div id="message" style="margin-top:15px;color:#2575fc;font-weight:bold;"></div>
+</div>
+
+<!-- Bottom Navigation -->
+<div class="bottom-nav">
+  <div class="nav-btn active" onclick="showPage('home', this)">🏠 হোম</div>
+  <div class="nav-btn" onclick="showPage('coins', this)">🚀 Boosting</div>
+  <div class="nav-btn" onclick="showPage('earn', this)">🎬 Earn</div>
+</div>
+
+<script>
+  let adsWatched = 0;
+  let timerActive = false;
+  let countdown;
+  const progressEl = document.getElementById('progress');
+  const watchAdBtn = document.getElementById('watchAd');
+  const messageEl = document.getElementById('message');
+  const boostStatus = document.getElementById('boostStatus');
+  const timerEl = document.getElementById('timer');
+  const adContainer = document.getElementById('adContainer');
+
+  function showPage(id, el) {
+    document.querySelectorAll('.page').forEach(p => p.classList.remove('active'));
+    document.getElementById(id).classList.add('active');
+    document.querySelectorAll('.nav-btn').forEach(b => b.classList.remove('active'));
+    el.classList.add('active');
+  }
+
+  // Helper to dynamically inject the ad script into adContainer
+  function injectAdScript() {
+    // Create a fresh container for this ad (so SDK can render inside)
+    adContainer.innerHTML = ''; // clear previous ad
+    const wrapper = document.createElement('div');
+    wrapper.id = 'libtl_ad_wrap_' + Date.now();
+    adContainer.appendChild(wrapper);
+
+    // Create script element
+    const s = document.createElement('script');
+    s.src = '//libtl.com/sdk.js';
+    s.setAttribute('data-zone', '10172531');
+    s.setAttribute('data-sdk', 'show_10172531');
+
+    // Some SDKs insert UI at script parent; ensure script is appended to wrapper
+    wrapper.appendChild(s);
+
+    // Optionally show temporary message while loading
+    messageEl.textContent = '🔄 অ্যাড লোড হচ্ছে — একটু অপেক্ষা করুন...';
+
+    // After a short delay, clear message (we can't know exact SDK callbacks)
+    setTimeout(() => {
+      messageEl.textContent = '';
+    }, 4000);
+  }
+
+  // When user clicks watchAd: inject script and increment ad count
+  watchAdBtn.addEventListener('click', () => {
+    // disable button briefly to avoid double-click spam and allow ad to load
+    watchAdBtn.disabled = true;
+    watchAdBtn.style.opacity = 0.7;
+
+    // inject the ad script into the ad container (this will show the ad UI if SDK supports)
+    injectAdScript();
+
+    // increase adsWatched (we assume a click == one ad view attempt)
+    if (adsWatched < 10) {
+      adsWatched++;
+      progressEl.textContent = `দেখেছেন: ${adsWatched}/10 অ্যাড`;
+      // unlock when reach 10
+      if (adsWatched === 10) {
+        unlockBoosting();
+      }
+    }
+
+    // re-enable button after a short delay so user can watch next ad
+    setTimeout(() => {
+      watchAdBtn.disabled = false;
+      watchAdBtn.style.opacity = 1;
+    }, 2500); // 2.5s — আপনার ইচ্ছামতো বাড়ানো যাবে
+  });
+
+  function unlockBoosting() {
+    messageEl.innerHTML = "✅ আপনার TikTok Boosting আনলক হয়েছে! এখন 'Boosting' পেইজে গিয়ে আপনার অফারটি নিন। ধন্যবাদ।";
+    boostStatus.innerHTML = `
+      <div style="text-align:center; background:#e8f5e9; padding:15px; border-radius:15px;">
+        <h3>✅ আপনার অফারটি আনলক হয়েছে!</h3>
+        <p>👉 নিচের বাটনে ক্লিক করে <b>১ ঘন্টা ৩০ মিনিট</b> ফ্রি ফলোয়ার, লাইক ও ভিউ বাড়িয়ে নিন।</p>
+        <a href="https://zefoy.com/" id="boostLink" target="_blank" class="link-btn">🚀 TikTok Boosting শুরু করুন</a>
+      </div>
+    `;
+    startTimer(5400); // 1 hour 30 min
+  }
+
+  function startTimer(seconds) {
+    timerActive = true;
+    updateTimerDisplay(seconds);
+    countdown = setInterval(() => {
+      seconds--;
+      updateTimerDisplay(seconds);
+      if (seconds <= 0) {
+        clearInterval(countdown);
+        lockBoosting();
+      }
+    }, 1000);
+  }
+
+  function updateTimerDisplay(seconds) {
+    const h = Math.floor(seconds / 3600);
+    const m = Math.floor((seconds % 3600) / 60);
+    const s = seconds % 60;
+    timerEl.textContent = `⏱️ সময় বাকি: ${h} ঘন্টা ${m} মিনিট ${s} সেকেন্ড`;
+  }
+
+  function lockBoosting() {
+    boostStatus.innerHTML = `
+      <div style="text-align:center; background:#fff3e0; padding:15px; border-radius:15px;">
+        <h3>⏰ সময় শেষ!</h3>
+        <p>৩ ঘন্টা পর আবার অ্যাড দেখে আনলক করতে পারবেন।</p>
+      </div>
+    `;
+    timerEl.textContent = "";
+    messageEl.innerHTML = "⚠️ টাইম শেষ হয়েছে! অনুগ্রহ করে ৩ ঘন্টা পর আবার আসবেন এবং নতুন করে ১০টি অ্যাড দেখবেন। ধন্যবাদ।";
+    adsWatched = 0;
+    progressEl.textContent = 'দেখেছেন: 0/10 অ্যাড';
+    setTimeout(() => {
+      boostStatus.innerHTML = `<p>🔒 আনলক করার জন্য আগে ১০টি অ্যাড দেখুন।</p>`;
+    }, 10800000); // 3 hours delay
+  }
+</script>
+
+</body>
+</html>
